@@ -1,0 +1,13 @@
+datasets
+transformers
+sentencepiece
+sacrebleu
+unbabel-comet
+torch
+accelerate
+regex
+tqdm
+numpy
+pandas
+datasketch
+xxhash
