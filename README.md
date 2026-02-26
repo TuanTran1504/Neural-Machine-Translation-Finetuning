@@ -2,7 +2,7 @@
 
 This repo is a small end-to-end project for **cleaning multilingual parallel data**, **fine-tuning a small translation model (SLM)**, and **evaluating translation quality + consistency**.
 
-It focuses on the parts that actually matter in MT work: data quality, reproducibility, and measurable evaluation (not vibes).
+It focuses on the parts that actually matter in MT work: data quality, reproducibility, and measurable evaluation.
 
 ---
 
